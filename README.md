@@ -24,9 +24,9 @@ A minimalist, highly cost-effective web app that optimizes raw, unstructured tex
 
 | 💻 Software & Logic | 🔌 Hardware & Engineering | 🎨 Design & Soft Skills |
 | :--- | :--- | :--- |
-| • C / C++ Programming | • Arduino Prototyping | • UI/UX Design & Wireframing |
+| • C / C++ Programming | • Arduino Prototyping | • UI/UX Design |
 | • Prompt Engineering | • Circuit Analysis Foundations | • Public Speaking & Presentation |
-| • Structured LLM Outputs | • Microcontroller Interfacing | • Team Leadership |
+| • Structured LLM Outputs | | • Team Leadership |
 
 ---
 
