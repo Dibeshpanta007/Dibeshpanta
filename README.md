@@ -6,7 +6,7 @@ I don't just build wrappers; I build systematic, efficient systems that treat AI
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 🅿️ Parkthau (Major 1st-Sem Group Project)
 An end-to-end smart parking prototype built completely from scratch. This was a fully collaborative, non-AI generated engineering project that taught me the fundamentals of hardware-software integration and team leadership.
@@ -16,11 +16,11 @@ An end-to-end smart parking prototype built completely from scratch. This was a 
 ### 🤖 AI Prompt Generator
 A minimalist, highly cost-effective web app that optimizes raw, unstructured text into production-ready prompts using advanced context framing.
 *   **The Constraint:** Achieves extreme consistency and strict formatting boundaries using an ultra-efficient pipeline of **only 3–4 master prompts**.
-*   **Status:** Live on Render 🚀
+*   **Status:** Live on Render 
 
 ---
 
-## 🛠️ Core Skills & Arsenal
+##  Core Skills 
 
 | 💻 Software & Logic | 🔌 Hardware & Engineering | 🎨 Design & Soft Skills |
 | :--- | :--- | :--- |
