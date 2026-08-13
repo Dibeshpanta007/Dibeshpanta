@@ -1,6 +1,6 @@
 # 👋 Namaste, I'm Dibesh Panta!
 
-I am an **Electronics and Information Engineering student** at the **Institute of Engineering (IOE), Pulchowk Campus**. I balance low-level software logic and hardware engineering with creative user experiences and advanced prompt engineering paradigms. 
+I am Electronics and Information Engineering student at Pulchowk Campus. I balance low-level software logic and hardware engineering with creative user experiences and advanced prompt engineering paradigms. 
 
 I don't just build wrappers; I build systematic, efficient systems that treat AI inputs with strict engineering rigor.
 
